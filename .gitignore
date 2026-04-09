@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.claude/
+
+# Generated expense reports (keep template only)
+20*_*.xlsx
+~$*.xlsx
